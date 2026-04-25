@@ -1,70 +1,68 @@
-# Getting Started with Create React App
+# API Calls with Redux Toolkit (RTK Query)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern frontend example showing how to handle API calls using **Redux Toolkit** and **RTK Query** in a clean, scalable, and production-friendly way.
 
-## Available Scripts
+This project demonstrates how to fetch and manage API data in a React application without relying on manual request handling patterns.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## Why This Project?
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Most frontend applications need to fetch and manage API data.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+A common approach is to use request libraries directly and manually handle:
 
-### `npm test`
+- loading state
+- error state
+- caching
+- retries
+- stale data
+- duplicate requests
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+That approach works, but in larger applications it often becomes harder to scale and maintain.
 
-### `npm run build`
+This project demonstrates a cleaner approach using **Redux Toolkit Query (RTK Query)** — a modern API layer built on top of Redux Toolkit that helps manage server state in a safer and more structured way.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Why RTK Query Instead of Manual API Handling?
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+RTK Query provides a more structured and production-friendly way to manage API communication.
 
-### `npm run eject`
+It gives you:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- built-in caching
+- automatic request deduplication
+- predictable state management
+- centralized API handling
+- loading and error state support
+- scalable API architecture
+- better maintainability in larger products
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Instead of scattering request logic across components, RTK Query keeps API behavior centralized and easier to reason about.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## What This Project Demonstrates
 
-## Learn More
+This project shows how to:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- structure API logic using RTK Query
+- create a centralized API layer
+- fetch product data from a mock source
+- render product lists
+- fetch a single product by ID
+- manage loading and UI state cleanly
+- organize code using feature-first architecture
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+It is intentionally simple so the API flow is easy to understand and extend.
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Tech Stack
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Vite
+- React
+- TypeScript
+- Redux Toolkit
+- RTK Query
